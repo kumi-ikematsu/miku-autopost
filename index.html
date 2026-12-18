@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MikuAutoPost — TikTok Creator Video Publishing Tool</title>
+  <style>
+    :root { --bg:#fdfafb; --card:#ffffff; --ink:#2c2230; --sub:#6c5c70; --accent:#d24c76; --border:#eedce4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    .wrap { max-width:780px; margin:0 auto; padding:48px 20px 72px; }
+    header { text-align:center; margin-bottom:36px; }
+    .badge { display:inline-block; background:#fbe9f0; color:var(--accent); font-weight:700; font-size:13px; padding:4px 14px; border-radius:999px; }
+    h1 { font-size:32px; margin:14px 0 8px; }
+    .lead { color:var(--sub); margin:0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px; margin-bottom:20px; box-shadow:0 8px 24px rgba(140,80,110,0.05); }
+    h2 { font-size:20px; margin:0 0 12px; color:var(--accent); }
+    ul { padding-left:20px; margin:8px 0 0; }
+    li { margin-bottom:8px; }
+    .links { display:flex; gap:14px; flex-wrap:wrap; margin-top:20px; }
+    a.btn { display:inline-block; text-decoration:none; background:var(--accent); color:#fff; padding:10px 20px; border-radius:999px; font-weight:600; font-size:14px; }
+    a.btn.sub { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+    footer { text-align:center; color:var(--sub); font-size:13px; margin-top:40px; }
+    footer a { color:var(--accent); text-decoration:none; margin:0 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">TikTok Official API Creator Tool</span>
+      <h1>MikuAutoPost</h1>
+      <p class="lead">Personal Short-Video Publishing Tool for TikTok Creators / TikTokクリエイター向けショート動画投稿支援ツール</p>
+    </header>
+
+    <section class="card">
+      <h2>Overview / サービス概要</h2>
+      <p>
+        <strong>MikuAutoPost</strong> is a creator-operated desktop and local web publishing tool that helps a TikTok creator prepare vertical short-form wellness &amp; motivational videos and publish them to their own authorized TikTok account using TikTok's official <strong>Login Kit</strong> and <strong>Content Posting API</strong>.
+      </p>
+      <p>
+        <strong>MikuAutoPost</strong> は、TikTok クリエイター本人が作成した縦型ショート動画を、TikTok 公式の <strong>Login Kit</strong> および <strong>Content Posting API</strong> を通じて、認可済みの自身の TikTok アカウントへ安全に送信・投稿するための個人用ツールです。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How It Works / 主な機能</h2>
+      <ul>
+        <li><strong>TikTok OAuth Login (user.info.basic):</strong> Authenticates the creator's TikTok account and displays the connected creator profile. / クリエイターのTikTokアカウントを安全に認証し、プロフィール情報を表示します。</li>
+        <li><strong>Creator Review &amp; Posting Controls (video.publish / video.upload):</strong> Queries TikTok's Creator Info API, lets the creator choose privacy settings, interaction settings (comment/duet/stitch), commercial content disclosure, and confirm TikTok's Music Usage Confirmation before publishing. / 公開範囲・コメント等の許可設定・商業コンテンツ開示・規約同意を確認したうえで動画を投稿します。</li>
+        <li><strong>Local-First Privacy:</strong> Videos, captions, and OAuth tokens stay strictly on the creator's own device and are never sold or shared with third parties. / 動画・トークン情報はクリエイター本人の端末内のみで安全に管理し、第三者への提供は行いません。</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="./terms.html">Terms of Service / 利用規約</a>
+        <a class="btn sub" href="./privacy.html">Privacy Policy / プライバシーポリシー</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 MikuAutoPost. All rights reserved.</p>
+      <p>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

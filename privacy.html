@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy / プライバシーポリシー — MikuAutoPost</title>
+  <style>
+    :root { --bg:#fdfafb; --card:#ffffff; --ink:#2c2230; --sub:#6c5c70; --accent:#d24c76; --border:#eedce4; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+    .wrap { max-width:780px; margin:0 auto; padding:44px 20px 72px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px; }
+    h1 { margin-top:0; font-size:28px; }
+    h2 { font-size:18px; color:var(--accent); margin-top:26px; }
+    .meta { color:var(--sub); font-size:14px; margin-bottom:24px; }
+    ul { padding-left:20px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy / プライバシーポリシー</h1>
+      <p class="meta">App Name: MikuAutoPost | Last Updated: December 18, 2026</p>
+
+      <h2>1. Data We Access / 取得する情報</h2>
+      <p>When you authorize MikuAutoPost with your TikTok account via TikTok Login Kit, the App accesses only the minimum data necessary to operate:</p>
+      <ul>
+        <li><strong>Basic Profile Information (<code>user.info.basic</code>):</strong> Open ID, display name, and avatar URL to verify and display the connected creator account.</li>
+        <li><strong>Creator Publishing Metadata &amp; Upload/Publish Permission (<code>video.upload</code>, <code>video.publish</code>):</strong> Allowed privacy options, interaction capabilities, and temporary OAuth access/refresh tokens to upload or publish videos initiated by the creator.</li>
+      </ul>
+      <p>TikTokログイン連携時に取得する情報は、アカウント確認用の基本プロフィール情報（表示名・アイコン等）と、動画のアップロード・投稿に必要なOAuthトークンおよびクリエイター投稿設定情報のみです。</p>
+
+      <h2>2. How We Use Data / 情報の利用目的</h2>
+      <p>
+        Collected data is used exclusively to display creator publishing controls and transmit creator-selected video files directly to TikTok's official servers. We do not use your data for advertising, analytics profiling, or AI training.
+        <br>取得した情報は、投稿設定画面の表示およびTikTok公式サーバーへの動画送信のみに使用します。広告配信、第三者分析、その他の目的には一切使用しません。
+      </p>
+
+      <h2>3. Data Storage &amp; Security / 保管とセキュリティ</h2>
+      <p>
+        OAuth access tokens and refresh tokens are stored strictly locally on the creator's personal computer with restricted file permissions (owner read/write only, <code>chmod 600</code>). The App does not operate a centralized database and does not sell, rent, or transfer user data to any third party.
+        <br>認証トークンはクリエイター本人の端末内のみに厳格なアクセス制限付きで保存されます。外部サーバーへの保存や、第三者への提供・販売は一切行いません。
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion / 保存期間と削除方法</h2>
+      <p>
+        Tokens are retained only while the user chooses to keep the local tool connected. You can revoke access anytime from TikTok Settings &rarr; Security &rarr; Manage App Permissions, and delete the local credential file (<code>secrets.json</code>) to immediately erase all stored credentials.
+        <br>TikTokアプリの設定画面からいつでも連携を解除でき、端末内の認証ファイル（<code>secrets.json</code>）を削除することで保存情報を即座に完全消去できます。
+      </p>
+
+      <h2>5. Contact / お問い合わせ</h2>
+      <p>
+        Operator: Miku (MikuAutoPost)<br>
+        Creator Profile: <a href="https://www.tiktok.com/@sang0510_k" target="_blank" rel="noopener">https://www.tiktok.com/@sang0510_k</a>
+      </p>
+
+      <p style="margin-top:28px;"><a href="./index.html">&larr; Back to MikuAutoPost Home</a> | <a href="./terms.html">Terms of Service</a></p>
+    </div>
+  </div>
+</body>
+</html>
